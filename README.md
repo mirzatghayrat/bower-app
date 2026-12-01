@@ -7,3 +7,4 @@ Static pages for the Bower iPhone and Apple Watch app, served at https://aralem.
 - `/privacy/` — privacy policy
 
 The pages are generated from the app's own policy text. Contact: support@aralem.dev
+

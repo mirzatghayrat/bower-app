@@ -1,23 +1,263 @@
-<!doctype html><html lang="en"><head><title>Bower</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Bower finds the patterns in your own sleep, heart and activity data, and shows the evidence behind each one.">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bower: know what moves your numbers</title>
+<meta name="description" content="Bower finds the patterns in your own sleep, heart and activity data on iPhone and Apple Watch, and shows the evidence behind each one. No account, no server, read-only access to Apple Health.">
 <link rel="canonical" href="https://aralem.dev/bower-app/">
-<style>
-:root{color-scheme:light dark;--bg:#f3f6ea;--fg:#10140f;--mute:#4a5540;--line:#c9cfbd;--accent:#3d5a00}
-@media (prefers-color-scheme:dark){:root{--bg:#10140f;--fg:#f3f6ea;--mute:#a9b39c;--line:#2f3829;--accent:#cdf564}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
-h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:40px 0 8px;padding-top:20px;border-top:1px solid var(--line)}
-h3{font-size:17px;margin:24px 0 6px}p,li{color:var(--fg)}ul{padding-left:20px}li{margin:6px 0}
-a{color:var(--accent)}code{font-size:.92em}.mute{color:var(--mute)}
-</style></head><body><main>
-<h1>Bower</h1>
-<p class="mute">A wellness app for iPhone and Apple Watch, made by Aralem. Not a medical device.</p>
-<p>Bower reads the sleep, heart and activity data already on your iPhone, adds what you eat and how the day went, and shows what tends to change your numbers: a late dinner, a morning workout, a late night. The numbers are calculated on your iPhone by fixed rules; there is no account and no server.</p>
-<h2>Help and policies</h2>
-<ul>
-<li><a href="support/">Support</a></li>
-<li><a href="privacy/">Privacy policy</a></li>
-<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a> (Apple's standard licence)</li>
-</ul>
-<p>Write to <a href="mailto:support@aralem.dev?subject=Bower">support@aralem.dev</a>.</p>
-</main></body></html>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#10140f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bower">
+<meta property="og:title" content="Bower: know what moves your numbers">
+<meta property="og:description" content="Patterns found in your own sleep, heart and activity data, each with its evidence. For iPhone and Apple Watch.">
+<meta property="og:url" content="https://aralem.dev/bower-app/">
+<meta property="og:image" content="https://aralem.dev/bower-app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bower on iPhone: today's read, with the line 'Know what moves your numbers.'">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bower: know what moves your numbers">
+<meta name="twitter:description" content="Patterns found in your own sleep, heart and activity data, each with its evidence. For iPhone and Apple Watch.">
+<meta name="twitter:image" content="https://aralem.dev/bower-app/assets/og.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="./"><img src="assets/icon.webp" width="34" height="34" alt="">Bower</a>
+  <nav class="sections" aria-label="Sections">
+    <a href="#how">How it works</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">Questions</a>
+    <span class="cta soon" data-store>Coming soon</span>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <div>
+    <p class="eyebrow">For iPhone and Apple Watch</p>
+    <h1>Know what moves your numbers.</h1>
+    <p class="lede">Bower reads the sleep, heart and activity data already on your iPhone, adds what you eat and how the day went, and shows what tends to change your numbers: <strong>a late dinner, a morning workout, a late night.</strong> Every read comes with its evidence.</p>
+    <div class="actions">
+      <span class="cta soon" data-store data-long>Coming soon to the App Store</span>
+      <a class="ghost" href="#how">See how it works</a>
+    </div>
+    <p class="note">Free to use. Bower Plus adds the daily read and your patterns, first month free.</p>
+  </div>
+  <div class="stage">
+    <div class="phone"><img src="assets/phone-today.webp" width="660" height="1435" alt="Bower's Today screen. Today's read says: a late dinner cost you deep sleep, with last night's sleep, HRV and resting heart rate underneath."></div>
+    <div class="watch"><img src="assets/watch-today.webp" width="320" height="390" alt="Bower on Apple Watch: three rings place sleep, HRV and resting heart rate against your usual range."></div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="head">
+    <p class="eyebrow">How it works</p>
+    <h2>Numbers by rules. <em>Words by AI.</em></h2>
+    <p>Bower compares you with you. What it tells you is worked out on your iPhone by fixed rules that give the same answer every time; AI is only allowed to put the result into words.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>It reads what you already have</h3><p>Up to 90 days of Apple Health: sleep and its stages, heart rate, HRV, workouts, steps and more. Read-only, and only the types you choose.</p></div>
+    <div class="step"><b>2</b><h3>It learns your usual</h3><p>Each measure gets a range of its own, built from your own days. A number is high or low for you, not against a population average.</p></div>
+    <div class="step"><b>3</b><h3>It looks for what follows what</h3><p>Days with a late dinner are set against days without one. A pattern is reported only after it has shown up at least seven times.</p></div>
+  </div>
+
+  <div class="feature">
+    <div class="copy">
+      <p class="eyebrow">Today's read</p>
+      <h2>One read a day, <em>with the evidence.</em></h2>
+      <p>Each morning Bower says the one thing most worth knowing about last night, in a sentence. Tap it and the working is laid out: what happened, what is usual for you, and how sure Bower is.</p>
+      <ul>
+        <li>The numbers behind every claim, next to your own usual</li>
+        <li>A plan for the day built from what has worked for you</li>
+        <li>"Not right?" lets you tell Bower when it has it wrong</li>
+        <li>Ask Bower a follow-up question about your numbers</li>
+      </ul>
+    </div>
+    <div class="shot pair">
+      <div class="phone"><img loading="lazy" src="assets/phone-today.webp" width="660" height="1435" alt="Today's read on the Today screen."></div>
+      <div class="phone"><img loading="lazy" src="assets/phone-evidence.webp" width="660" height="1435" alt="The evidence screen: you ate close to bedtime, deep sleep came in short, HRV is in your band, and how sure Bower is."></div>
+    </div>
+  </div>
+
+  <div class="feature flip">
+    <div class="shot"><div class="phone"><img loading="lazy" src="assets/phone-patterns.webp" width="660" height="1435" alt="The Patterns screen: dinner within three hours of bed is followed by less deep sleep; a workout before noon by more sleep."></div></div>
+    <div class="copy">
+      <p class="eyebrow">Patterns</p>
+      <h2>Patterns found in <em>your own data.</em></h2>
+      <p>Not tips from a blog. Bower lists what has gone together in your days, how many times it happened, and how strong the link is. What it has not seen often enough yet is marked "still learning".</p>
+      <ul>
+        <li>Sleep, recovery and food, each counted in your own days</li>
+        <li>Every pattern shows how often it held, for example 29 of 29 times</li>
+        <li>Log meals and a 20-second check-in to give it more to work with</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="copy">
+      <p class="eyebrow">Self-tests</p>
+      <h2>Don't guess. <em>Test it on yourself.</em></h2>
+      <p>A pattern is a hint, because other things changed on those days too. So Bower turns it into a short test: finish dinner by a set time for five nights, and it compares those nights with your earlier ones and tells you, with the numbers, whether it held.</p>
+      <ul>
+        <li>Only the nights you actually did it count</li>
+        <li>The result is stated plainly, including when nothing changed</li>
+      </ul>
+    </div>
+    <div class="shot"><div class="phone"><img loading="lazy" src="assets/phone-pattern-test.webp" width="660" height="1435" alt="A pattern in detail: deep sleep on nights with an early dinner against nights with a late one, and a five-night test to try."></div></div>
+  </div>
+
+  <div class="feature flip">
+    <div class="shot"><div class="phone"><img loading="lazy" src="assets/phone-body.webp" width="660" height="1435" alt="The Body screen: sleep, heart rate variability, resting heart rate and steps, each against your usual range."></div></div>
+    <div class="copy">
+      <p class="eyebrow">Body</p>
+      <h2>Measured against <em>your own usual.</em></h2>
+      <p>Sleep, HRV, resting heart rate, steps and the rest, over 7, 30 or 90 days, each drawn against the range that is normal for you. This part of Bower is free, and stays free.</p>
+      <ul>
+        <li>In your band, above it or below it, at a glance</li>
+        <li>A plain explanation of what each measure is and what moves it</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="copy">
+      <p class="eyebrow">Report</p>
+      <h2>One page <em>your doctor</em> can read.</h2>
+      <p>Thirty or ninety days on a single sheet: averages, your typical range, what stands out, and a note in your own words. Export it as a PDF and share it yourself; Bower sends it nowhere.</p>
+      <ul>
+        <li>Charts with the days that stand out marked</li>
+        <li>States where the data came from and that it is not a diagnosis</li>
+      </ul>
+    </div>
+    <div class="shot"><div class="phone"><img loading="lazy" src="assets/phone-report.webp" width="660" height="1435" alt="The Report screen: a one-page health summary with averages and typical ranges, and a button to make a PDF."></div></div>
+  </div>
+</section>
+
+<section id="watch">
+  <div class="head">
+    <p class="eyebrow">Apple Watch and widgets</p>
+    <h2>Read it <em>in a glance.</em></h2>
+    <p>A watch face is too small for sentences, so the watch app is drawn as pictures. Home Screen and Lock Screen widgets show the same numbers on your iPhone.</p>
+  </div>
+  <div class="watches">
+    <figure><div class="watch"><img loading="lazy" src="assets/watch-today.webp" width="320" height="390" alt="Watch: sleep, HRV and resting heart rate as rings against your usual range."></div><figcaption><strong>Today</strong>Against your usual range</figcaption></figure>
+    <figure><div class="watch"><img loading="lazy" src="assets/watch-night.webp" width="320" height="390" alt="Watch: last night drawn on a clock face, 6 hours 32 minutes, with sleep stages."></div><figcaption><strong>Last night</strong>On a clock face</figcaption></figure>
+    <figure><div class="watch"><img loading="lazy" src="assets/watch-week.webp" width="320" height="390" alt="Watch: the last seven days of sleep, HRV, resting heart rate and steps as small charts."></div><figcaption><strong>The week</strong>Seven days, four measures</figcaption></figure>
+    <figure><div class="watch"><img loading="lazy" src="assets/watch-plan.webp" width="320" height="390" alt="Watch: today's plan on an arc of the day, with the next item and a countdown."></div><figcaption><strong>The plan</strong>What is next, and when</figcaption></figure>
+    <figure><div class="watch"><img loading="lazy" src="assets/watch-checkin.webp" width="320" height="390" alt="Watch: a check-in with energy from one to five and tags for coffee, alcohol, stress and feeling unwell."></div><figcaption><strong>Check-in</strong>Twenty seconds, from the wrist</figcaption></figure>
+  </div>
+</section>
+
+<section class="privacy" id="privacy">
+  <div class="head">
+    <p class="eyebrow">Privacy</p>
+    <h2>Your health data stays <em>on your iPhone.</em></h2>
+    <p>Bower was built so that there is nowhere else for it to go.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><h3>Read-only access</h3><p>Bower asks Apple Health for read access only and never writes to it. You choose which types to share.</p></div>
+    <div class="fact"><h3>No account, no server</h3><p>There is nothing to sign up for. Aralem runs no server for Bower, so nothing it reads and nothing you enter is sent to us.</p></div>
+    <div class="fact"><h3>No ads, no tracking</h3><p>No advertising, no analytics code and no tracking of any kind.</p></div>
+    <div class="fact"><h3>Worked out on the phone</h3><p>Your numbers, ranges and patterns are calculated on your iPhone by fixed rules.</p></div>
+    <div class="fact"><h3>AI on the device by default</h3><p>A new install uses Apple's on-device model. Data goes to an AI service off the iPhone only after you choose one in Settings and allow it on a screen that lists what is sent.</p></div>
+    <div class="fact"><h3>No sync service</h3><p>Bower does not use iCloud Drive, CloudKit or any other sync, and what you log is kept out of iCloud Backup.</p></div>
+  </div>
+  <p class="after">Apart from that, data leaves the iPhone only as a small summary of today sent to your own paired Apple Watch, and in files you share yourself: the export and the doctor report. The <a href="privacy/">privacy policy</a> says exactly what each feature uses.</p>
+</section>
+
+<section id="pricing">
+  <div class="head">
+    <p class="eyebrow">Pricing</p>
+    <h2>Your numbers are free. <em>The reading is Plus.</em></h2>
+  </div>
+  <div class="plans">
+    <div class="plan">
+      <div class="name">Free, always</div>
+      <p class="price">$0</p>
+      <p class="sub">No trial clock, no card.</p>
+      <ul>
+        <li>Your body numbers against your own usual range</li>
+        <li>Meal and check-in logging</li>
+        <li>The numbers on Apple Watch and in widgets</li>
+        <li>Export or delete your data at any time</li>
+      </ul>
+    </div>
+    <div class="plan plus">
+      <div class="name">Bower Plus</div>
+      <p class="price">$39.99 <small>a year</small></p>
+      <p class="sub">or $5.99 a month. First month free.</p>
+      <ul>
+        <li>Today's read, with the evidence behind it</li>
+        <li>Patterns in your own data, and tests to prove them</li>
+        <li>Ask Bower anything about your numbers</li>
+        <li>Weekly reviews, early heads-ups and doctor-ready reports</li>
+        <li>The read and the plan on Apple Watch</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine">The first month is free if your Apple Account has not had Bower Plus before. It then renews at the price shown until you cancel, which you can do at any time in your Apple Account's subscriptions. Prices are in US dollars and vary by country or region.</p>
+
+  <p class="notice"><strong>Bower is a wellness app, not a medical device.</strong> It does not diagnose, treat or prevent any condition. What it finds are patterns in your own data, not medical advice.</p>
+</section>
+
+<section id="faq">
+  <div class="head">
+    <p class="eyebrow">Questions</p>
+    <h2>Before you ask.</h2>
+  </div>
+  <div class="faq">
+    <details><summary>What do I need?</summary><p>An iPhone with iOS 18 or later. Sleep stages, HRV, breathing rate, blood oxygen and wrist temperature need an Apple Watch worn at night; the watch app needs watchOS 11 or later.</p></details>
+    <details><summary>How long before it finds a pattern?</summary><p>Bower reports a pattern only after the same thing has happened at least seven times, next to at least seven days without it. It reads up to the last 90 days from Apple Health, so the sleep and workout history you already have counts from the first day. Patterns about meals and check-ins need you to log them.</p></details>
+    <details><summary>Does it need AI, or Apple Intelligence?</summary><p>No. Numbers, ranges, patterns and the daily read are worked out by fixed rules. AI rewords the read, answers questions in Ask Bower and estimates a meal from a photo. Those need an iPhone with Apple Intelligence, or your own API key added in Settings. Everything else works without AI.</p></details>
+    <details><summary>Where does my data go?</summary><p>Nowhere, unless you send it. There is no account and no server. If you choose an AI service off the iPhone, Bower first shows what would be sent and asks you to allow it. The <a href="privacy/">privacy policy</a> has the detail.</p></details>
+    <details><summary>How do I cancel, or delete everything?</summary><p>Bower Plus is bought through the App Store; manage or cancel it in your Apple Account settings, under Subscriptions. "Delete everything Bower stored" in Settings removes what Bower keeps. Your data in Apple Health is not touched.</p></details>
+    <details><summary>When can I get it?</summary><p>Bower is in final testing and is coming to the App Store soon. Questions in the meantime: <a href="mailto:support@aralem.dev?subject=Bower">support@aralem.dev</a>.</p></details>
+  </div>
+</section>
+
+<section class="closing">
+  <h2>Know what moves <em>your numbers.</em></h2>
+  <p class="lede">Your own data, read by fixed rules, explained in plain words.</p>
+  <div class="actions"><span class="cta soon" data-store data-long>Coming soon to the App Store</span></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="row">
+    <a class="brand" href="./"><img src="assets/icon.webp" width="34" height="34" alt="">Bower</a>
+    <nav aria-label="Help and policies">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy policy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+      <a href="mailto:support@aralem.dev?subject=Bower">support@aralem.dev</a>
+    </nav>
+  </div>
+  <p>Bower is made by <a href="https://aralem.dev/">Aralem</a>. It is a wellness app, not a medical device. Apple, iPhone, Apple Watch, Apple Health and App Store are trademarks of Apple Inc. &copy; 2026 Aralem.</p>
+</footer>
+
+</div>
+<script>
+// When Bower is live on the App Store, set this one line to
+// "https://apps.apple.com/app/id6841539178" and every "Coming soon" becomes a download link.
+var STORE_URL = "";
+if (STORE_URL) {
+  document.querySelectorAll("[data-store]").forEach(function (el) {
+    var a = document.createElement("a");
+    a.className = "cta";
+    a.href = STORE_URL;
+    a.textContent = el.hasAttribute("data-long") ? "Download on the App Store" : "Get Bower";
+    el.replaceWith(a);
+  });
+}
+</script>
+</body>
+</html>
